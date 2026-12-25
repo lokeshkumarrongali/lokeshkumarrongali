@@ -88,7 +88,6 @@ I'm an Associate Software Engineer at **Accenture**, based in Hyderabad, India, 
   <a href="https://leetcode.com/u/lokeshkumarrongali/">LeetCode profile</a> · <a href="https://www.geeksforgeeks.org/user/lokeshkumap018/">GeeksforGeeks profile</a>
 </div>
 
-<!-- SNAKE_START: Uncomment the following section after the first successful Contribution Snake workflow run.
 ## 🐍 Contribution snake
 
 <picture>
@@ -96,7 +95,6 @@ I'm an Associate Software Engineer at **Accenture**, based in Hyderabad, India, 
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lokeshkumarrongali/lokeshkumarrongali/output/github-contribution-grid-snake.svg" />
   <img width="100%" src="https://raw.githubusercontent.com/lokeshkumarrongali/lokeshkumarrongali/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
 </picture>
-SNAKE_END -->
 
 ## 🌐 Let's connect
 
